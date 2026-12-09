@@ -1,5 +1,5 @@
 import React from "react";
-
+import { Link } from "react-router-dom";
 function Footer() {
     return (
         <div className="container ">
@@ -24,33 +24,33 @@ function Footer() {
 
                 {/* Social Icons Row 1 (Requires Bootstrap Icons or FontAwesome) */}
                 <div className="d-flex gap-3 mb-2 fs-5">
-                    <a href="#" className="text-secondary text-decoration-none" aria-label="X">
+                    <Link to="#" className="text-secondary text-decoration-none" aria-label="X">
                         <i className="bi bi-twitter-x"></i>
-                    </a>
-                    <a href="#" className="text-secondary text-decoration-none" aria-label="Facebook">
+                    </Link>
+                    <Link to="#" className="text-secondary text-decoration-none" aria-label="Facebook">
                         <i className="bi bi-facebook"></i>
-                    </a>
-                    <a href="#" className="text-secondary text-decoration-none" aria-label="Instagram">
+                    </Link>
+                    <Link to="#" className="text-secondary text-decoration-none" aria-label="Instagram">
                         <i className="bi bi-instagram"></i>
-                    </a>
-                    <a href="#" className="text-secondary text-decoration-none" aria-label="LinkedIn">
+                    </Link>
+                    <Link to="#" className="text-secondary text-decoration-none" aria-label="LinkedIn">
                         <i className="bi bi-linkedin"></i>
-                    </a>
+                    </Link>
                 </div>
 
                 <hr className="my-2 w-75 text-muted" />
 
                 {/* Social Icons Row 2 */}
                 <div className="d-flex gap-3 mb-3 fs-5">
-                    <a href="#" className="text-secondary text-decoration-none" aria-label="YouTube">
+                    <Link to="#" className="text-secondary text-decoration-none" aria-label="YouTube">
                         <i className="bi bi-youtube"></i>
-                    </a>
-                    <a href="#" className="text-secondary text-decoration-none" aria-label="WhatsApp">
+                    </Link>
+                    <Link to="#" className="text-secondary text-decoration-none" aria-label="WhatsApp">
                         <i className="bi bi-whatsapp"></i>
-                    </a>
-                    <a href="#" className="text-secondary text-decoration-none" aria-label="Telegram">
+                    </Link>
+                    <Link to="#" className="text-secondary text-decoration-none" aria-label="Telegram">
                         <i className="bi bi-telegram"></i>
-                    </a>
+                    </Link>
                 </div>
 
                 {/* App Store Badges */}
@@ -76,14 +76,14 @@ function Footer() {
             <div lg={2} md={3} sm={6} className="col">
                 <h5 className="fs-6 fw-semibold mb-3 text-dark">Account</h5>
                 <ul className="list-unstyled">
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Open demat account</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Minor demat account</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">NRI demat account</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">HUF demat account</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Commodity</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Dematerialisation</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Fund transfer</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">MTF</a></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Open demat account</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Minor demat account</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">NRI demat account</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">HUF demat account</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Commodity</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Dematerialisation</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Fund transfer</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">MTF</Link></li>
                 </ul>
             </div>
 
@@ -91,14 +91,14 @@ function Footer() {
             <div lg={2} md={3} sm={6} className="col">
                 <h5 className="fs-6 fw-semibold mb-3 text-dark">Support</h5>
                 <ul className="list-unstyled">
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Contact us</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Support portal</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">How to file a complaint?</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Status of your complaints</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Bulletin</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Circular</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Z-Connect blog</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Downloads</a></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Contact us</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Support portal</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">How to file a complaint?</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Status of your complaints</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Bulletin</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Circular</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Z-Connect blog</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Downloads</Link></li>
                 </ul>
             </div>
 
@@ -106,14 +106,14 @@ function Footer() {
             <div lg={2} md={3} sm={6} className="col">
                 <h5 className="fs-6 fw-semibold mb-3 text-dark">Company</h5>
                 <ul className="list-unstyled">
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">About</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Philosophy</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Press &amp; media</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Careers</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Zerodha Cares (CSR)</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Zerodha.tech</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Open source</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Referral program</a></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">About</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Philosophy</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Press &amp; media</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Careers</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Zerodha Cares (CSR)</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Zerodha.tech</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Open source</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Referral program</Link></li>
                 </ul>
             </div>
 
@@ -121,14 +121,14 @@ function Footer() {
             <div lg={2} md={3} sm={6} className="col">
                 <h5 className="fs-6 fw-semibold mb-3 text-dark">Quick links</h5>
                 <ul className="list-unstyled">
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Upcoming IPOs</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Brokerage charges</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Market holidays</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Economic calendar</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Calculators</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Markets</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Sectors</a></li>
-                    <li className="mb-2"><a href="#" className="text-decoration-none text-secondary">Gift Nifty</a></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Upcoming IPOs</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Brokerage charges</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Market holidays</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Economic calendar</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Calculators</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Markets</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Sectors</Link></li>
+                    <li className="mb-2"><Link to="#" className="text-decoration-none text-secondary">Gift Nifty</Link></li>
                 </ul>
             </div>
             </div>
