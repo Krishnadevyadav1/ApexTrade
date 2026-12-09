@@ -1,5 +1,5 @@
 import React from "react";
-
+import { Link } from "react-router-dom";
 function Navbar() {
     return (
 
@@ -14,22 +14,22 @@ function Navbar() {
                 <div class="collapse navbar-collapse" id="navbarSupportedContent" >
                     <ul class="navbar-nav mr-auto ">
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Signup</a>
+                            <Link class="nav-link" to="/signup">Signup</Link>
                         </li>
                         <li class="nav-item ">
-                            <a class="nav-link " href="#">About</a>
+                            <Link class="nav-link " to="/about">About</Link>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Products</a>
+                            <Link class="nav-link" to="/product">Products</Link>
                         </li>
 
                          <li class="nav-item">
-                            <a class="nav-link" href="#">Pricing</a>
+                            <Link class="nav-link" to="/pricing">Pricing</Link>
                         </li>
 
                          <li class="nav-item">
-                            <a class="nav-link" href="#">Support</a>
+                            <Link class="nav-link" to="/support">Support</Link>
                         </li>
 
   
